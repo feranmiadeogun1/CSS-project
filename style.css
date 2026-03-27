@@ -1,0 +1,46 @@
+nav ul{
+    display:flex;
+    list-style:none;
+    justify-content:center;
+    text-decoration:none;
+    font-family:roboto;
+
+}
+li{
+    margin:30px;
+    text-decoration:none;
+    font-family:roboto;
+
+}
+
+body{
+    font-family:roboto;
+
+}
+.products{
+    background-color: blueviolet;
+    text-decoration:none;
+    font-family:roboto;
+    font color:blue;
+
+}
+#resume{
+ color: blue;
+ font-family: roboto;
+
+}
+#work{
+    color: blue;
+     font-family: roboto;
+
+}
+#resume{
+    color: blue;
+    font-family: roboto;
+
+}
+#about{
+    color: blue;
+    font-family: roboto;
+    
+}
